@@ -28,7 +28,8 @@ Run `python3 -B paths.py` to check the 500 health factor pairs and `python3 -B w
 
 ### Rebuild the vector PDFs
 
-The two original grid files are included in this package. If working directly from the source tree, copy `figure01.npz` and `figure02.npz` from the [pinned data directory](https://github.com/hipovel/defi-liquidation-reproduction/tree/1b1ba3515798a0019e2f3a1f8e380132896ba549/reproduction/data) into an empty working directory with this package's current Python scripts and requirements. Use plot_frl.py for both figures.
+The two input arrays, `figure01.npz` and `figure02.npz`, are included.
+Run `plot_frl.py` from the repository root to regenerate both figures.
 
 For optional rendering use CPython 3.12, NumPy 2.5.5 and Matplotlib 3.11.2 in a dedicated environment. The complete tested environment is pinned in `requirements.txt`. Once installed, no network access is needed.
 
